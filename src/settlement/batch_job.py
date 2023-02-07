@@ -13,3 +13,7 @@ def run(transactions):
             batch = []
     if batch:
         yield batch
+
+
+# --- ghi chú thay đổi ---
+# - Sửa thứ tự gom batch theo thời gian
