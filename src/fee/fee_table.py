@@ -3,3 +3,7 @@
 
 def current_fees(db) -> dict:
     return {r["channel"]: r["fee"] for r in db.query("SELECT channel, fee FROM fee_table WHERE active")}
+
+
+# --- ghi chú thay đổi ---
+# - Thêm test cho phí phần trăm
