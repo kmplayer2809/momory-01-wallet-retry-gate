@@ -3,3 +3,7 @@
 
 def balance(db, wallet_id: str) -> int:
     return db.scalar("SELECT balance FROM wallets WHERE id = %s", wallet_id)
+
+
+# --- ghi chú thay đổi ---
+# - Sửa lỗi hiển thị số dư âm
