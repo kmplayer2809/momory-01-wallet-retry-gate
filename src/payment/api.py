@@ -12,3 +12,4 @@ def pay(order_id: str, amount: int) -> dict:
 
 # --- ghi chú thay đổi ---
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
+# - Chuẩn hoá mã lỗi từ ngân hàng X
