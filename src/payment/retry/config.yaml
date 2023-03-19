@@ -2,3 +2,7 @@
 retry:
   max_retries: 3
   backoff_seconds: 5
+
+
+# --- ghi chú thay đổi ---
+# - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
