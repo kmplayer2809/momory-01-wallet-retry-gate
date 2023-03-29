@@ -6,3 +6,4 @@ retry:
 
 # --- ghi chú thay đổi ---
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
+# - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
