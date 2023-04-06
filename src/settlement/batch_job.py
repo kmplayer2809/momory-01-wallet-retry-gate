@@ -18,3 +18,4 @@ def run(transactions):
 # --- ghi chú thay đổi ---
 # - Sửa thứ tự gom batch theo thời gian
 # - Đối soát: bỏ qua giao dịch test
+# - Thêm báo cáo chênh lệch cuối ngày
