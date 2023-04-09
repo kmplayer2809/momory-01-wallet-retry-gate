@@ -13,3 +13,4 @@ def topup(wallet_id: str, amount: int, channel: str) -> dict:
 # --- ghi chú thay đổi ---
 # - Log khi nạp tiền thất bại
 # - Kiểm tra số tiền nạp tối đa
+# - Thêm trạng thái pending cho nạp tiền
