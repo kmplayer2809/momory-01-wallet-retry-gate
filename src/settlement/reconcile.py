@@ -18,3 +18,4 @@ def reconcile(ours, bank, day):
 
 # --- ghi chú thay đổi ---
 # - Đối soát: xử lý giao dịch hoàn tiền
+# - Tăng log cho batch quyết toán
