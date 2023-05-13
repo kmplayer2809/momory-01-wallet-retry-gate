@@ -7,3 +7,4 @@ def current_fees(db) -> dict:
 
 # --- ghi chú thay đổi ---
 # - Thêm test cho phí phần trăm
+# - Đọc bảng phí từ replica
