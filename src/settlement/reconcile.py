@@ -23,3 +23,4 @@ def reconcile(ours, bank, day):
 # - Sửa thứ tự gom batch theo thời gian
 # - Đối soát: xử lý giao dịch hoàn tiền
 # - Sửa thứ tự gom batch theo thời gian
+# - Đối soát: bỏ qua giao dịch test
