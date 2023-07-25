@@ -11,3 +11,4 @@ def balance(db, wallet_id: str) -> int:
 # - Sửa lỗi hiển thị số dư âm
 # - Thêm trạng thái pending cho nạp tiền
 # - Chuẩn hoá wallet_id
+# - Chuẩn hoá wallet_id
