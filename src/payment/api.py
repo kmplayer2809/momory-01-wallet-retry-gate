@@ -17,3 +17,4 @@ def pay(order_id: str, amount: int) -> dict:
 # - Bắt lỗi 5xx tách khỏi lỗi 4xx
 # - Thêm log request id khi gọi ngân hàng X
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
+# - Thêm metric thời gian phản hồi ngân hàng X
