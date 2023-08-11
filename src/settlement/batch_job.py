@@ -20,3 +20,4 @@ def run(transactions):
 # - Đối soát: bỏ qua giao dịch test
 # - Thêm báo cáo chênh lệch cuối ngày
 # - Tăng log cho batch quyết toán
+# - Sửa thứ tự gom batch theo thời gian
