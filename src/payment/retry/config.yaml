@@ -8,3 +8,4 @@ retry:
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
 # - Thêm metric thời gian phản hồi ngân hàng X
+# - Thêm metric thời gian phản hồi ngân hàng X
