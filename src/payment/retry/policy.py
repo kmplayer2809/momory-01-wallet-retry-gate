@@ -19,3 +19,4 @@ def with_retry(fn, *args, **kw):
 
 # --- ghi chú thay đổi ---
 # - Thêm log request id khi gọi ngân hàng X
+# - Refactor client dùng chung httpx
