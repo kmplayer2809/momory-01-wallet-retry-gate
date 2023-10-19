@@ -21,3 +21,4 @@ def charge(order_id: str, amount: int, idempotency_key: str) -> dict:
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Ghi chú cửa sổ idempotency của ngân hàng X
 # - Thêm metric thời gian phản hồi ngân hàng X
+# - Chuẩn hoá mã lỗi từ ngân hàng X
