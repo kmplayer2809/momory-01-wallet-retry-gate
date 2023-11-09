@@ -23,3 +23,4 @@ def charge(order_id: str, amount: int, idempotency_key: str) -> dict:
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Chuẩn hoá mã lỗi từ ngân hàng X
 # - Sửa typo trong thông báo lỗi thanh toán
+# - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
