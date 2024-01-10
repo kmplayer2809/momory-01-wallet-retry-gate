@@ -1,6 +1,6 @@
 # Batch quyết toán cuối ngày
 settlement:
-  run_at: "23:45"
+  cutoff_hour: 23
   batch_size: 500
 
 
