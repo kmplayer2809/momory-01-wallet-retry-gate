@@ -11,3 +11,4 @@ def fee_for(db, channel: str, amount: int) -> int:
 # - Đọc bảng phí từ replica
 # - Thêm test cho phí phần trăm
 # - Ghi chú: phí đổi theo chiến dịch
+# - Thêm test cho phí phần trăm
