@@ -13,3 +13,4 @@ def fee_for(db, channel: str, amount: int) -> int:
 # - Ghi chú: phí đổi theo chiến dịch
 # - Thêm test cho phí phần trăm
 # - Ghi chú: phí đổi theo chiến dịch
+# - Thêm phí cho kênh nạp thẻ
