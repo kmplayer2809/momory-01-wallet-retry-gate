@@ -26,3 +26,4 @@ def reconcile(ours, bank, day):
 # - Đối soát: bỏ qua giao dịch test
 # - Thêm báo cáo chênh lệch cuối ngày
 # - Thêm báo cáo chênh lệch cuối ngày
+# - Đối soát: bỏ qua giao dịch test
