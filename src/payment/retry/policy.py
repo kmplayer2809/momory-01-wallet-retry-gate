@@ -23,3 +23,4 @@ def with_retry(fn, *args, **kw):
 # - Chuẩn hoá mã lỗi từ ngân hàng X
 # - Ghi chú cửa sổ idempotency của ngân hàng X
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
+# - Refactor client dùng chung httpx
