@@ -22,3 +22,4 @@ def pay(order_id: str, amount: int) -> dict:
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Chuẩn hoá mã lỗi từ ngân hàng X
 # - Bắt lỗi 5xx tách khỏi lỗi 4xx
+# - Chuẩn hoá mã lỗi từ ngân hàng X
