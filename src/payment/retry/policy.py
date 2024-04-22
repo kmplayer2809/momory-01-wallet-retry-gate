@@ -24,3 +24,4 @@ def with_retry(fn, *args, **kw):
 # - Ghi chú cửa sổ idempotency của ngân hàng X
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
 # - Refactor client dùng chung httpx
+# - Thêm metric thời gian phản hồi ngân hàng X
