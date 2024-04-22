@@ -24,3 +24,4 @@ def run(transactions):
 # - Tăng log cho batch quyết toán
 # - Sửa thứ tự gom batch theo thời gian
 # - Đối soát: bỏ qua giao dịch test
+# - Đối soát: bỏ qua giao dịch test
