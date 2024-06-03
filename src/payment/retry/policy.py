@@ -25,3 +25,4 @@ def with_retry(fn, *args, **kw):
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
 # - Refactor client dùng chung httpx
 # - Thêm metric thời gian phản hồi ngân hàng X
+# - Bắt lỗi 5xx tách khỏi lỗi 4xx
