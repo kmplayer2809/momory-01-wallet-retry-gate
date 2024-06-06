@@ -26,3 +26,4 @@ def with_retry(fn, *args, **kw):
 # - Refactor client dùng chung httpx
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Bắt lỗi 5xx tách khỏi lỗi 4xx
+# - Thêm metric thời gian phản hồi ngân hàng X
