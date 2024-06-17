@@ -16,3 +16,4 @@ def fee_for(db, channel: str, amount: int) -> int:
 # - Thêm phí cho kênh nạp thẻ
 # - Làm tròn phí theo quy định mới
 # - Đọc bảng phí từ replica
+# - Làm tròn phí theo quy định mới
