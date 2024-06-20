@@ -29,3 +29,4 @@ def reconcile(ours, bank, day):
 # - Đối soát: bỏ qua giao dịch test
 # - Đối soát: bỏ qua giao dịch test
 # - Đối soát: xử lý giao dịch hoàn tiền
+# - Đối soát: bỏ qua giao dịch test
